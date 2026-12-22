@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="demo.css">
+</head>
+<!-- css styles ,types of selectors -->
+<style>
+    h2{
+        color:brown;
+    }
+    p{
+        color: blueviolet;
+    }
+    .fe{
+color: bisque;
+background: navy;
+    }
+    .be{
+        color: black;
+        background: purple;
+    }
+    .program{
+        color:yellow;
+    }
+    #el1{
+        color: red;
+    }
+    #el2{
+        color: brown;
+    }
+    .box{
+        background-color: yellow;
+        color:blue;
+        width:200px;
+        height:100px;
+        padding: 10px 20px 30px 40px;
+        padding: 10px 20px;
+        padding: 10px 10px;
+        border:5px solid red;
+        border:5px dotted red;
+        border:5px dashed red;
+        border-radius: 20px;
+        margin: 20px;
+        margin: 20px 30px 40px 50px;
+        
+
+    }
+</style>
+<body>
+    <!-- box model -->
+<div class="box">box1</div>
+<div class="box">box2</div>
+
+    <!-- inline css -->
+     <h1 style="color:blue;background:lightgreen;">Learn CSS</h1>
+     <br>
+    <!-- internal css (style) -->
+     <h2>build styles and designs</h2>
+     <p>
+        i am a new learner for css
+     </p>
+     <!-- external css (link ) -->
+      <h3>extend css styles and animatons</h3>
+
+<!-- types of selectors:
+ 1. simple selector
+(a)tagname selector or element selector
+(b)class selector(.)
+(c)id selector(#)
+priority:id,class,tagname
+ 2.combinators
+ 3.pseudo class
+ 4.pseudo element-->
+
+ <!-- class selector -->
+
+<h1 id="el1">frontend tech</h1>
+<p class="fe">html</p>
+<p class="fe program">css</p>
+<p class="fe">js</p>
+
+<h1 id="el2">backend tech</h1>
+<div class="be program">python</div>
+<div class="be">fastapi</div>
+<div class="be">django</div>
+
+</body>
+</html>
