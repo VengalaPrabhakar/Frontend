@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+
+</head>
+<style>
+*{
+    margin:o;
+    padding:0;
+    box-sizing:box-border;
+  }
+    header{
+        background: black;
+        color: white;
+        padding: 3%;
+        display: flex;
+        justify-content: space-between;
+
+    }
+    header span{
+        color: green;
+        border: 2px solid green;
+        margin: 10px;
+
+    }
+
+    nav a{
+        color: white;
+        padding: 8px;
+        transition: all o.3s;
+
+    }
+    nav a:hover{
+        color: pink;
+    }
+
+    .s1{
+        background:black;
+        color: white;
+        padding: 10px;
+        display: flex;
+        align-items: center;
+        line-height: 1.5;
+        font-size: 1.5rem;
+
+    }
+    .s1>div{
+        flex-basis: 50%;
+    }
+    .s1 span{
+        color: green;
+    }
+    .s1 img{
+        width: 600px;
+        height: 600px;
+
+    }
+    .btn1,.btn2{
+        padding: 10px;
+        border: 2px solid green;
+        color: white;
+        background: transparent;
+        transition: all 0.2s;
+
+    }
+    .btn1{
+        background: green;
+        color:black;
+        
+
+    }
+    .btn1:hover,.btn2:hover{
+        color: green;
+        transform: (0,-10px);
+    }
+
+    .s2{
+        background: black;
+        padding: 10px;
+    }
+    .s2>div{
+        background:rgb(0,0,89);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        
+    }
+   .s2 h1{
+    background: pink;
+    padding: 20px;
+    color: white;
+   }
+
+   .s3{
+    background: rgb(0,0,89);
+    color: white;
+    padding: 5%;
+    text-align: center;
+    text-decoration: 3px solid green underline;
+   }
+   .parent{
+    display: flex;
+    gap: 25px;
+   }
+   .child{
+    background:rgb(0,139,67);
+    height: 30vh;
+    border: 1px solid yellow;
+
+   }
+   .child i{
+    font-size: 2.2rem;
+
+   }
+   .s3 h1{
+    padding: 20px;
+   }
+</style>
+<body>
+
+    <header>
+        <h1><span>PV</span>Pavan Volley</h1>
+        <nav>
+            <a href="">About</a>
+            <a href="">Services</a>
+            <a href="">Contacts</a>
+            <a href="">Games</a>
+        </nav>
+    </header>
+
+    <section class="s1">
+
+        <div>
+            <h1></span>HI' I AM A <span>VOLLEY BALL</span></h1>
+            <h2>Coaching at Vshakapatnam</h2>
+            <p>improve techinques and storng game play stratergey <br>
+               patience and mind game also improve for any team to give best.</p>
+            <button class="btn1">View Webpage</button> 
+            <button class="btn2">Join</button>  
+        </div>
+        <div>
+            <img src="https://cdn.britannica.com/81/198481-050-10CED2D9/Gilberto-Godoy-Filho-ball-Brazil-Argentina-volleyball-2007.jpg" alt="">
+        </div>
+    </section> 
+
+    <section class="s2">
+        <div>
+           <h1>VOLLEY BALL</h1>
+        </div>
+
+    </section>
+
+    <section class="s3">
+
+        <h2>WHAT IS IT</h2>
+        
+        <div class="parent">
+            <div class="child">
+             <i class="fa-brands fa-itch-io"></i>
+               <h3>Game plan</h3>
+               <p>mainly imporve skills and techniques <br>
+                 try to your best </p>
+            </div>
+
+             <div class="child">
+               <i class="fa-solid fa-user"></i>
+               <h3>Game changer</h3>
+               <p>mainly imporve skills and techniques <br>
+                 try to your best </p>
+            </div>
+
+             <div class="child">
+               <i class="fa-solid fa-trophy"></i>
+               <h3>winner</h3>
+               <p>mainly imporve skills and techniques <br>
+                 try to your best </p>
+            </div>
+      
+         <div class="child">
+              <i class="fa-solid fa-ranking-star"></i>
+               <h3>best player</h3>
+               <p>mainly imporve skills and techniques <br>
+                 try to your best </p>
+            </div>
+
+             <div class="child">
+               <i class="fa-solid fa-people-carry-box"></i>
+               <h3>team name</h3>
+               <p>mainly imporve skills and techniques <br>
+                 try to your best </p>
+            </div>
+
+
+        </div>
+    </section>
+</body>
+</html>

@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    *{
+        margin:0px;
+        padding: 0px;
+        box-sizing: border-box;
+    }
+    header{
+        background:gray;
+        color:black;
+        padding: 20px;
+        display: flex;
+        justify-content:space-between;
+       align-items: center;
+    }
+    header span{
+        color: pink;
+        border: solid blue;
+
+    }
+    nav a{
+        color:black;
+        padding: 8px;
+        transition: all 0.5sec;
+
+    }
+    nav a:hover{
+        color: pink;
+    }
+    .s1{
+        background: lightslategray;
+        color: white;
+        padding: 20px;
+        display: flex;
+        align-items:center;
+        
+    }
+    .s1 span{
+        color: pink;
+    }
+    .s1 img{
+        width: 50%;
+        height:50%;
+    }
+    .s1>div{
+        flex-basis:50%;
+    }
+    .btn1,.btn2{
+        color:green;
+        padding: 10px;
+        border: 2rem solid green;
+        transition: all o.5s;
+    }
+    .btn1{
+        color: green;
+        background: black;
+    }
+    .btn1:hover,.btn2:hover{
+        transform: translate(o, -10px);
+    }
+</style>
+<body>
+    <header>
+        <h2><span>PR</span> Pavan Resturant</h2>
+        <nav>
+            <a href="">About</a>
+            <a href="">Menu</a>
+            <a href="">Contacts</a>
+            <a href="">Rating</a>
+        </nav>
+    </header>
+    <section class="s1">
+        <div>
+            <h1>Food& <span>Spices</span></h1>
+            <h2>Best Master Chiefs</h2>
+            <p>
+                offers table setups, lighting ideas, and plated dish inspiration
+            </p>
+            <button class="btn1">View Menu</button>
+            <button class="btn2">Price</button>
+        </div>
+        <div>
+            <img src="https://pub-aaa82e9851064d22b954c3ebbafc9ae6.r2.dev/generated/thumbnails/delicious-flying-tacos-with-fresh-ingredients-lOFqQ052YlAjaN2oGd1Yv.webp" alt="">
+        </div>
+    </section>
+</body>
+</html>
