@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <!-- 
+    functions:
+
+    It is block of resuable code thst is used to perform specific task 
+    when something invokes it
+
+    It is defined with function keyword followed by name followed by ()
+    may include parameters followed by {/block of code}
+
+    1) defining a functiion 
+    function greet(){
+        //block of code
+        console.log('hello user welcome to the page')
+    }
+    2) invoking or calling a function
+    greet ()
+
+
+    parameter : are like local varaible which recives the values
+
+    arguments : are the values that are passed while calling
+
+     -->
+
+
+
+
+</head>
+<body>
+    
+   <button onclick="clc('1')">1</button>
+   <button onclick="clc('2')">2</button>
+   <button onclick="clc('3')">3</button>
+   <button onclick="clc('4')">4</button>
+   <button onclick="clc('+')">+</button>
+   <button onclick="clc('-')">-</button>
+   <button onclick="calc('=')">=</button>
+   <button onclick="Ac()">Ac</button>
+
+    <script>
+
+        function greet(n='dear'){
+            console.log(`hello  ${n} welcome to the page`)
+            return 3+2
+        }
+
+        greet('pavan')
+        greet('prabha')
+        greet('vijay')
+        greet()
+        greet()
+
+          /*
+         points:
+
+        1) function name  stores function definition
+        2) logging of the function calling will give you the return value
+        3) statemnets after return will not be executed
+        4) named functions can only be hoisted
+        */
+        
+
+        
+        greet('pavan')//calling
+
+        console.log(greet)//definiton
+        
+        console.log(greet())//definition+value
+        
+
+
+        let box=0;
+        function clc(val){
+            box+=val
+            console.log(box)
+        }
+
+        function calc(){
+            let final=eval(box)
+            console.log(final)
+        }
+
+        function Ac(){
+            box=0
+            console.log('cleared')
+        }
+
+    </script>
+</body>
+</html>

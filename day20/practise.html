@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    #s1{
+     
+        color: white;
+        padding: 20px;
+        display: grid;
+        grid-template-columns: 1fr 1fr ;
+        
+        gap: 20px;
+
+    }
+    #s1>div{
+         padding: 20px;
+            background: lightgreen;
+
+
+    }
+    .btn{
+        background: green;
+        color: black;
+        padding: 10px;
+        
+    }
+  
+</style>
+<body>
+    
+    
+<button class="btn" onclick="v()">Add to Cart</button>
+ <div id="s1"></div>
+
+     <script>
+    function v(){
+    let name=prompt('enter your name')
+    let age=prompt('enter your age ')
+    let branch=prompt('enter ur branch')
+    console.log(name,age,branch)
+    
+    let c=document.getElementById('s1')
+    let output=`
+    <div>
+        <h1>name : ${name}</h1>
+        <h1>age : ${age}</h1>
+        <h1>branch : ${branch}</h1>
+
+        </div>
+    
+    `
+   console.log(output)
+   c.innerHTML+=output
+
+    }
+     
+ 
+         </script>
+
+     
+
+   
+</body>
+</html>
