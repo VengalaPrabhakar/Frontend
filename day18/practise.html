@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+  
+</head>
+<body>
+ <h1 id="title">hello</h1>
+ <h1 id="marks">student marks</h1>
+ <h1 id="result">resukts for student</h1>
+    <script>
+       let name=prompt('enter your name')
+       let age=prompt('enter your age ')
+       let city=prompt('enter your city ')
+       console.log(name,age,city)
+
+    let a=document.getElementById('title')
+    a.innerHTML='this is my details'
+    a.style.color='orange'
+    a.style.background='green'
+    a.style.padding='30px'
+    a.style.display='flex'
+    a.style.justifyContent='center'
+
+    // condtional statements:
+
+    let marks=+prompt('enter your marks')
+     
+    let grade;
+
+    if(marks>75 && marks<100){
+        grade="A grade"
+    }else if(marks>45){
+        grade="B grade"
+    }else{
+        grade="fail"
+    }
+    console.log(marks,grade)
+
+
+// 
+
+    let b=document.getElementById('marks')
+    b.innerHTML=` hello my name ${name} is marks ${marks} and grade is ${grade}`
+    b.style.color='skyblue'
+    b.style.background='gray'
+    b.style.padding='30px'
+
+
+
+// 
+
+    let num=+prompt('enter a number')
+    if(num%2==0){
+        console.log("even");
+    }else{
+        console.log("odd");
+    }
+
+
+   let c=document.getElementById('result')
+   c.innerHTML=` hello this is my total result`
+   c.style.color='navy'
+   c.style.background='gray'
+   c.style.display='flex'
+   c.style.justifyContent='center'
+   c.style.padding='40px'
+
+
+//    for loop
+
+   for(let i=1;i<=50;i++){
+     console.log(i)
+   }
+
+  
+
+    </script>
+</body>
+</html>
