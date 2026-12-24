@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="" id="registerform">
+        <input type="text" id="inp1"><br>
+        <input type="email" id="inp2"><br>
+        <button type="submit">submit</button>
+
+    </form>
+
+    <script>
+        let form=document.getElementById('registerform')
+        form.onsubmit=function(e){
+            e.preventDefault()
+            // it will prevent the automatic form resubmission
+
+            console.log('form submited')
+            
+            // how to access the form values
+
+            console.log(e.target[0].value)
+            console.log(e.target[1].value)
+
+            // 2nd way :
+
+            let inp1=document.getElementById('inp1')
+            console.log(inp1.value)
+
+            let inp2=document.getElementById('inp2')
+            console.log(inp2.value)
+        }
+        console.log('form submited')
+
+        /*
+        regex:
+              it is used to addd the validation
+
+              1) text match
+              let str='hello'
+              let pattern=/hello/
+
+              2) single occcurance smallcase - /[a-z]/
+              multiple occurance smallcase - /[a-z]+/
+              uppercase - /[A-Z]+/
+              numnber- /[0-9]+/
+              alphanumerical - /[0-9a-zA-Z]/
+              special characters -/[@#$^&*]/
+
+
+        */
+
+        let str='9392849297'
+        let pattern=/[0-9]{10}/
+        console.log(str.match(pattern))
+
+        let emailpattern=/[a-z0-9.]+@[a-z]+\.[a-z]{3}/
+        let emailtext='prabhakar@gmail.com'
+        console.log(emailtext.match(emailpattern))
+
+        let passwordpattern=/(?=.*[A-Z])(?=.*[a-z])(?=.*[0-9])(?=.*[@#$*&^]).{8,12}/
+        let password='Pavan@123'
+        console.log(password.match(passwordpattern))
+
+    </script>
+</body>
+</html>
