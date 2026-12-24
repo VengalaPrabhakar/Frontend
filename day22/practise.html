@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // practise questions for string :
+
+        // 1.Find the length of a given string.
+
+        let str="pavanofficial"
+
+        console.log(str.length)//13
+
+
+        // 2.Print each character using a for loop.
+
+        let name = "JavaScript"
+        for(let i=0;i<name.length;i++){
+            console.log(name[i])
+        }
+
+    //   3. Convert a string into uppercase.
+
+         let a = "JavaScript"
+         console.log(a.toUpperCase())
+
+        // 4. Reverse a string using a loop.
+
+         let b = "JavaScript"
+         console.log(b.trim().split('').reverse())
+
+
+        // 5. Reverse a string using split(), reverse(), and join().
+
+        let c="pythonfullstack"
+        console.log(b.trim().split('').reverse().join(''))
+
+
+        // 6. Check whether a string is a palindrome.
+
+        function ispalindrome(c){
+            let d=c.trim().split('').reverse().join('')
+            console.log(d==c)
+        }
+        ispalindrome('mom') // palindrome
+
+        ispalindrome('donkey') // not palindrome
+
+
+        // 7.Count the number of spaces in a string.
+
+        let d="         pyhtonlife     programing   langauage           "
+        count=0
+        for(let i=0; i<d.length; i++){
+            if(i==""){
+                count++
+            }
+        }
+        console.log("count spaces:",count)
+
+
+        // 8.Count the number of words in a sentence.
+
+        let name1="pavanofficial"
+        console.log(name1.length)
+
+        //9. Replace all spaces with hyphens.
+
+       let str2 = "Welcome to JavaScript class"  
+       console.log(str2.replaceAll(" ","--"))
+
+    //   10. Check whether a string contains a specified word using includes().
+     
+         let str3 = "Welcome to JavaScript class"  
+         console.log(str3.includes("python"))//false
+         console.log(str3.includes("Welco"))
+
+    </script>
+</body>
+</html>

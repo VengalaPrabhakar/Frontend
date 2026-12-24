@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+ 
+
+    <script>
+
+         /*
+    string :
+
+    it is a collection of charaters that are enclosed in '' or " " or ``
+
+    how to define str='hello wolrd'
+
+    methods:
+
+    1) length :
+
+    it specifies the length of the string
+
+    console.log(str.length)
+
+    2) charAt :
+
+    it specifies the character of the string
+
+    3) at :
+
+    it specifies the character at specified index and negative 
+
+    4) charCodeAt :
+
+    it specifes the ascci value at specified index
+
+    5) toUpperCase :
+
+    to convert the string uppercase
+
+    6) toLowerCase :
+
+    to convert the string in lowercase.
+
+    7) slicing :
+
+    it is used to extract a positon of the string.
+
+    8) trim :
+
+    it is used to remove the white spaces of the string.from begining and ending.
+
+    9) slipt:
+
+    it will convert the string into array.
+
+    10) reverse & join :
+
+    to revrse a string.
+
+    console.log(b.trim().split('').reverse())
+
+
+
+    11) concatenation:
+
+    to add string.
+
+    12) repeat :
+
+    to string is repaeated times.
+
+    13) replace :
+
+    it is used to replace the string.
+
+
+
+
+    */
+
+        let str='hello wolrd'
+
+        console.log(str)//hello wolrd
+        console.log(str[0])//h
+
+        console.log(str[-1])//undefined
+
+        console.log(str.length)//11
+
+        console.log(str.charAt(0))//h
+        console.log(str.charAt(4))
+
+        console.log(str.at(-1))//d
+        console.log(str.at(-3))
+
+        console.log(str.charCodeAt(1))//101
+        console.log(str.charCodeAt(6))
+
+        console.log(String.fromCharCode(65))//A
+
+        console.log(str.toUpperCase())//HELLLO WORLD
+
+        console.log(str.toLowerCase())//hello world
+
+        // slice:
+
+
+        console.log(str.slice(4,8))//o wo
+        console.log(str.slice(8))//rld
+        console.log(str.slice(-5))// world
+
+
+        // trim &split :
+
+
+        let str2='              javascript is amazing               '
+
+        console.log(str2.trim())//javascript is amazing
+
+
+        console.log(str2.trim().split(''))//j', 'a', 'v', 'a', 's', 'c', 'r', 'i', 'p', 't', ' ', 'i', 's', ' ', 'a', 'm', 'a', 'z', 'i', 'n', 'g'
+
+        console.log(str2.trim().split(' '))//javascript', 'is', 'amazing'
+
+        console.log(str2.trim().split('a'))//'j', 'v', 'script is ', 'm', 'zing'
+
+        console.log(str2.trim().split())//['javascript is amazing']
+
+
+    //    reverse &join :
+    
+        console.log(str.trim().split('').reverse())//['d', 'r', 'l', 'o', 'w', ' ', 'o', 'l', 'l', 'e', 'h']
+
+        console.log(str.trim().split('').reverse().join(''))//drlow olleh
+
+
+      
+        // concatenation :
+
+        let name='pavan'
+        let city='vizag'
+        console.log(name.concat(" ",city))//pavan vizag
+        console.log(name.concat(city))//pavanvizag
+
+
+        // repeat & replace :
+
+        console.log(name.repeat(5))
+        console.log(str2.replace('javascript','react'))
+
+
+
+        /*
+
+        searching methods :
+
+        1) indexOf:
+
+        it is used to find the index of a particular character.
+
+        if not fount it will return -1
+
+        2) includes :
+
+        it will check the whether the particular substring present in the string or not .
+
+        it will true or false.
+        */
+
+        console.log(name.indexOf('v'))//index value
+        console.log(name.indexOf('b'))//index value
+
+        console.log(str2.includes('javascript'))//check 
+
+
+        function ispalindrome(str){
+            let str2=str.split('').reverse().join('')
+            console.log(str==str2)
+        }
+        ispalindrome('mom')
+        ispalindrome('dad')
+        
+
+        let c=0
+        for (let i of str2.trim()){
+
+            if('aeiou'.includes(i)){
+                c++
+            }
+        }
+        console.log('vowels:',c)
+
+
+
+
+    </script>
+</body>
+</html>
