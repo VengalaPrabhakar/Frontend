@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+
+        /*
+        types of functions:
+
+        1) named functions :
+
+           A named function is a function that has a name.
+
+        2) arrow functions :
+
+           An arrow function is a concise way of writing a function using the => arrow syntax.
+
+
+        3) anomous functions:
+
+          when a function is defined without a function name.
+
+        4) self invoking function (iife):
+
+          when a function calls automatically when the page load.
+
+        5) callback funtions :
+          
+          when a function definition is passed to another function as an argument and later
+          executes in the outer function.
+
+        */
+
+    //    arrow functions :
+
+       let sum=(a,b)=>{
+        return a+b
+       }
+       console.log(sum(1,2))
+
+    //    we can eliminate () ,{}, and return 
+
+    let mul=a=>a*a
+    console.log(mul(6))
+
+    // anomous functions :
+
+    let div=function(a,b){
+        return a/b
+    }
+    console.log(div(6,2));
+
+    // self invoking function :
+
+    (function(){
+        alert('welcome to the page')
+    })()
+
+
+    // callback functions : imp 
+
+    function addtocart(a){
+        console.log('products are add to the cart')
+       a(order)
+    }
+
+    function payment(b){
+        console.log('payment processed')
+        console.log('payment completed')
+        b()
+    }
+
+    function order(){
+        console.log('order placed')
+    }
+
+    addtocart(payment)
+
+
+
+    </script>
+</body>
+</html>

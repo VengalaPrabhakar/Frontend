@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+
+        // Taks for js:
+
+//   named function display three times :
+
+        function greet(){
+            console.log('welcome to the javascript')
+            
+        }
+        greet();
+        greet();
+        greet();
+
+    
+// parameter and arguments :
+
+      function details(name,age,course){
+        console.log(`name: ${name}`)
+        console.log(`age: ${age}`)
+        console.log(`age: ${course}`)
+      
+      }
+      details("pavan","22","msc")
+
+
+    //   arrow functions :
+
+    let sum=(a,b)=>{
+       return a+b
+    }
+    console.log(sum(3,4))
+
+
+    let sub=(c,d)=>{
+        return c-d
+    }
+    console.log(sub(9,6))
+
+
+    let mulv=(e,f)=>{
+        return e*f
+    }
+    console.log(mulv(4,5))
+
+
+
+    
+    let div=(g,h)=>{
+        return g/h
+    }
+    console.log(div(600,4))
+
+
+// arrow functions :
+
+// sqaure of a number :
+
+ let squ=a=>a*a
+    console.log(squ(6))
+
+// cube of a number:
+
+ let cube=a=>a*a*a
+ console.log(cube(3))
+
+// additon of two numbers :
+
+let sum1=a=>a+a
+console.log(sum1(5))
+
+// find largest of two numbers :
+
+function largest(a,b){
+    if (a<b){
+        print(a)
+    }
+    else{
+       print(b)
+    } 
+}
+console.log("largest number:",(25,89))
+
+// anomous function :
+
+let div1=function(){
+    return
+
+}
+console.log(`hello guest`)
+
+
+// task 6: IIFE
+
+// (function() {
+//    console.log("welcome to the javascript class");
+// })();
+
+// callback functions:
+
+function register(a){
+    console.log('pending')
+    console.log('successfully done ')
+    a(dashboard)
+}
+function login(b){
+    console.log('verify to login ')
+    b()
+
+
+}
+function dashboard(){
+    console.log('display to your profile')
+
+}
+register(login)
+
+
+// real time mini callback project:
+
+function addtocart(c){
+    console.log('prodcuts addto cart')
+    c(order)
+    
+}
+function payment(b){
+    console.log('payment processing')
+    b()
+
+}
+function order(){
+    console.log('order confirmation')
+}
+
+addtocart(payment)
+
+
+
+
+    </script>
+</body>
+</html>
