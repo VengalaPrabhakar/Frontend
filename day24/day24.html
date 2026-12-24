@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+ 
+<body>
+   
+    <script>
+         /*
+
+    Array : it is used to store multiple values in a single variable
+          
+           it is a homogenous or hetrogenous
+
+
+    methods:
+
+          1) length : it counts the no of elements
+
+          2) at : it specified the item at specified index
+
+          3) splice : it is used to update , add and modify the items in an array 
+
+          4) push : it will add the item at the ending
+
+          5) pop : it will remove the item ending
+
+          6) unshift : it will add the item begining
+
+          7) shift : it will remove the item begining
+
+          8) reverse : it will reverse the array
+
+          9) join : it will convert the array into string 
+
+          10) concat : it is used to merge two or more array
+
+          11) flat : it will convert the multi diamensional array ito single diamensional
+
+          12) slice : it is used to slice out the part of an array
+
+          13) indexOf : it will return the index of a particular position
+
+          14) includes : it will checks the existence of an item  return true or false 
+
+
+
+
+       
+         
+    */
+
+        let arr=['html','css','js']
+        console.log(arr)
+
+        // access an items :
+        console.log(arr[0])//html
+        console.log(arr[1])//css
+        console.log(arr[-1])//undefined 
+
+        // how to array is mutable :
+        arr[0]='html5'
+
+        // how to add :
+        arr[3]='react'
+        arr[4]='python'
+        console.log(arr)
+
+        // splice : add,modify ,delete
+         
+        // delete
+        arr.splice(-1,1)
+        console.log(arr)
+
+        // modify
+        arr.splice(3,0,'java','python','mongodb')
+        console.log(arr)
+
+        // add
+        arr.splice(3,0,'html','cs5')
+        console.log(arr)
+
+
+        // push , pop , unshift, shift 
+        arr.push('bootstap')
+        arr.push('deep learing')
+
+        arr.pop()
+
+        arr.unshift('web development')
+        arr.unshift('basics')
+
+        arr.shift()
+
+        console.log(arr)
+
+        // reverse
+        console.log(arr.reverse())
+        
+        // join
+        console.log(arr.join())
+        console.log(arr.join('-'))
+        console.log(arr.join('+= '))
+        console.log(arr.join('tech  '))
+
+        // concat
+        console.log(arr.concat(['mysql'],['flask']))
+
+
+        // search methods 
+        console.log(arr.indexOf('js'))
+        console.log(arr.includes('html5'))
+
+
+        // flat :
+
+        // let arr2=[['html','css','jss'['react',['mysql','ai']]]]
+        // console.log(arr2.flat(5))
+
+
+
+        // objects: 
+
+         
+        let obj={
+            name:'pavan'
+        }
+        console.log(obj)
+
+        // each value dot knotation or sqaure knotation
+        console.log(obj.name)
+        console.log(obj['name'])
+
+        // add
+        obj.age='23'
+        obj['city']='vizag'
+
+        // modify 
+        obj['city']='hyd'
+
+        // delete
+        delete obj['age']
+
+        // add the all keys in an array
+        console.log(Object.keys(obj))
+
+        // add the all values of object in an array
+        console.log(Object.values(obj))
+
+        // it will add each key value pairs into an arry
+        console.log(Object.entries(obj))
+
+        console.log(obj)
+
+        let obj2={
+            name:'jesssy'
+        }
+
+        // it will allow the only modification
+
+        //  Object.seal(obj2)
+
+
+        // it wont allow add,delete adn modifications
+        Object.freeze(obj2)
+        obj2.name='jessyyyyy'
+        obj2.age=23
+        delete obj2.name
+
+        console.log(obj2)
+
+        
+
+
+    </script>
+
+</body>
+</html>
