@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <script>
+
+        /*
+
+       (1) Synchronous : first priority
+
+                    1) In synchronous operations, code is executed sequentially, one line at a time. 
+                    2) where one task prevents another from executing until it's complete.
+
+
+
+
+
+       (2) Asynchronous : Second 
+                     
+                    1) which executes parallely and which takes time .
+                    2)Asynchronous operations allow code to execute independently from the main program flow.
+                    3) asynchronous will execute after completion of all synchronous operations.
+
+
+       (3) Call Stack :
+                
+                     The call stack is a data structure that keeps track of function calls in the code
+                       runs in a last-in, first-out way.(LIFO)
+
+       (4) Web Api : 
+                   The Web APIs are not a part of the JavaScript engine, but they are part of the runtime 
+                   environment provided by the browser. There are a large number of APIs 
+                   (dom,bom,timers) available in modern browsers that allow us to use for a wide variety of things.
+
+       (5) Callback que : 
+                       The callback queue, also called the task queue. It works together with the call stack and Web APIs 
+                       to manage asynchronous code and event loop uses two separate queues: the macro task queue and the micro task queue.
+                       Both queues generally follow first-in, first-out (FIFO) order. 
+                       
+          (1) macro task que:
+                             The macro task queue is responsible for handling regular asynchronous tasks and has lower priority compared
+                               to the microtask queue
+
+                       Examples of Macro Tasks:
+                                    setTimeout()
+                                    setInterval()
+                                    DOM events (e.g., click, keydown)
+                                    network / I/O callbacks   
+                                    
+           (2) Micro task que: 
+                              The microtask queue handles small, high-priority asynchronous work. 
+                              
+                              
+                       Examples of micro que:
+                                           promises
+                                           async / await     
+       
+       (6) Event Loop:
+                     The event loop is a mechanism that continuously checks the call stack and the callback queue. 
+                     if the call stack is empty it will move the callback function at the front of the queue to the call stack,
+                     scheduling it for execution . 
+                     
+        (7) CallStack Overflow: 
+                              If the call stack grows too large, typically due to infinite recursion or excessive nested function calls,
+                              it can exceed the available memory allocated for the stack. This results in a "stack overflow" error and 
+                               crashes the program.            
+                     
+                     
+                                  
+        */
+
+        console.log("Task 1: Start");
+
+setTimeout(() => {
+    console.log("Task 2: Asynchronous Task (After 2 seconds)");
+}, 2000);
+
+
+console.log("Task 3: End");
+
+
+
+
+    </script>
+    
+</body>
+</html>
