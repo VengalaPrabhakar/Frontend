@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        /*
+
+       1) closure :
+
+                 when an inner function can able to remember and can able to modify
+                 the variable 
+                 which is defined in outer function even after the execution of outer function.
+
+       2) scopes : 
+               it is a life or accesssibility of an variable
+
+               three types of scopes:
+           
+               1) global scope: let const var
+
+                               variable which are defined in global level can able to access anywhere in the code 
+               
+               2) block scope : let and const
+               
+                               varibale which are defined inside the block can able to access within the block only.
+
+               3) local scope : let const var
+               
+                               varibale which are defined inside the function can able to access with in the block only.
+
+
+                
+        3) var let const:
+
+                        1) var :
+                                var can be redeclared
+                                var can be reassigned
+                                scopes- global,local
+                                var can be hoisted
+
+
+                        2) let :
+                                let cannot be redeclared
+                                let can be ressigned
+                                scopes-global,local,block
+                                let cannot be hosited
+                                
+                        3) const :
+                                  const can be redeclared
+                                  const cannot be reassigned
+                                  scopes-global,local,block
+                                  const cannot be hoisted beacause it was an tdz(tempororal dead zone)
+                        
+                            
+        4) localstorage:
+
+                        how to store data in local storage
+                        
+        
+        */
+
+
+        // clousure:
+
+        function outer(){
+            let c=0
+            console.log('outer is exectued')
+            return function(){
+                console.log('inner is executed')
+                console.log(c)
+                c++
+            }
+        }
+
+        // console.log(outer).... code
+        // outer()....calling
+        // outer()()...0
+        // outer()()...0
+        
+        let a=outer() // outer is exectued
+        a() // inner is exectued 0
+        a() // inner is executed 1
+        a()  //inner is exectued 2
+
+
+
+// scope : 1) global scope : varibale which are defined in global level which are access anywhere in the code 
+
+        var founder='sai kiran sir'
+        const founder1='sai teja sir'
+        let founder2='saketh sir'
+        console.log(founder)
+        console.log(founder1)
+        console.log(founder2)
+
+
+        {
+              console.log(founder)
+        console.log(founder1)
+        console.log(founder2)
+
+        }
+
+
+        function classroom(){
+        console.log(founder)
+        console.log(founder1)
+        console.log(founder2)
+           
+
+        }
+        classroom()
+
+// block scope:
+
+        {
+        var founder4='gopal'
+        let founder5='anwar'
+        const founder6='raju'
+        
+            console.log(founder4)
+            console.log(founder5)
+            console.log(founder6)
+        }
+        console.log(founder4) // var is inner and outside also executed
+
+        // console.log(founder5) // let is not executed outer
+        // console.log(founder6)  // const also not executed outer
+
+
+
+// local scope:
+
+            function greet(){
+                var std1='kumar'
+                let std2='prasanth'
+                const std3='raju'
+                console.log(std1,std2,std3)
+            }
+            greet()
+
+
+// localstorage: how to store data 
+
+
+           let student='prabha'
+           localStorage.setItem('pfs7',student)  // ... add to localstorage an item 
+        //    localStorage.removeItem('pfs8',student)  ... remove an  item 
+
+           let data=localStorage.getItem('pfs8')
+           console.log(data)
+
+           let students=['anwar','prasanth']
+           localStorage.setItem('pfs8',JSON.stringify(students))
+
+           let stddata=JSON.parse(localStorage.getItem('pfs8'))
+           console.log(stddata)
+
+        
+        
+    </script>
+</body>
+</html>
