@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    .container{
+        background: lightcoral;
+        color: white;
+        padding: 200px 10px ;
+        height: 100vh;
+    }
+    #search-box{
+        display: flex;
+        gap: 10px;
+    }
+</style>
+<body>
+    <!-- let url='https://openlibrary.org/search.json?q=python&utm_source=chatgpt.com' -->
+
+    <div class="container">
+        <h1>Open Library Book Search</h1>
+        <div class="search-box">
+            <input type="text" placeholder="enter your book" id="library">
+            <button onclick="getapidata()">search</button>
+        </div>
+        <div>Author Details
+            <h2 id="key">key:</h2>
+            <h2 id="name">name:</h2>
+            <h2 id="titile">title:</h2>
+            <h2 id="lang">lang:</h2>
+        </div>
+    </div>
+
+    <script>
+
+        async function getprom(){
+            let library=document.getElementById('library')
+            let url=`https://openlibrary.org/search.json?q=python&utm_source=chatgpt.com`
+            let res=await fetch(url)
+            let finalres=await res.json()
+
+            let key=document.getElementById('key')
+            let name=document.getElementById('name')
+            let title=document.getElementById('title')
+            let lang=document.getElementById('lang')
+
+            key.innerHTML="key: "+library.value
+            name.innerHTML="name:"+finalres.docs.author_key
+            title.innerHTML="title:"+finalres.docs.title
+            lang.innerHTML="lang:"+finalres.docs.language
+
+
+            console.log(finalres)
+
+            
+        }
+       getprom()
+    </script>
+</body>
+</html>
